@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Basics</title>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>PYTHON BASICS</h1>
+        <p>A simple, beginner-friendly guide to Python concepts.</p>
+    </header>
+    <main>
+        <section id="chapters">
+            <details class="chapter">
+                <summary>Chapter 1: Introduction to Programming</summary>
+                <div class="chapter-content">
+                    <details class="subtopic">
+                        <summary>What is a program?</summary>
+                        <p>
+                            A program is a set of instructions that tells the computer what to do.
+                            These instructions are written in a programming language (which is python in this case).
+                        </p>
+                    </details>
+                    <details class="subtopic">
+                        <summary>Natural vs formal languages</summary>
+                        <p>
+                            Natural languages (like English) are used for everyday communication.
+                            Formal languages (like Python) are designed for giving precise instructions.
+                        </p>
+                        <p>
+                            Natural languages can be vague or have multiple meanings.
+                            Formal languages must follow strict rules (syntax).
+                        </p>
+                    </details>
+                    <details class="subtopic">
+                        <summary>What is debugging?</summary>
+                        <p>
+                            Debugging means finding and fixing errors (bugs) in a program.
+                            Making mistakes is normal; learning to debug is an important skill.
+                        </p>
+                    </details>
+                    <details class="subtopic">
+                        <summary>The first program</summary>
+                        <pre><code>print("Hello, world!")</code></pre>
+                        <label class="output-toggle">
+                            <input type="checkbox" class="toggle-input">
+                            <span class="toggle-btn"></span>
+                            <pre class="output"><code>Hello, world!</code></pre>
+                        </label>
+                    </details>
+                </div>
+            </details>
+            <details class="chapter">
+                <summary>Chapter 2: Variables, Expressions &amp; Statements</summary>
+                <div class="chapter-content">
+                    <details class="subtopic">
+                        <summary>Values and types</summary>
+                        <p>Examples of different kinds of values in Python:</p>
+                        <pre><code>
+42          # integer (int)
+3.14        # floating-point number (float)
+"Python"    # string (str)
+True        # boolean (bool)</code></pre>
+                        <label class="output-toggle">
+                            <input type="checkbox" class="toggle-input">
+                            <span class="toggle-btn"></span>
+                            <pre class="output"><code>No visible output (just examples of values)</code></pre>
+                        </label>
+                    </details>
+                    <details class="subtopic">
+                        <summary>Variables and assignment</summary>
+                        <p>
+                            A variable is a name that refers to a value. The <code>=</code> sign is used to assign a value.
+                        </p>
+                        <pre><code>
+name = "Harry Potter"
+age = 12
+pi = 3.14
+print(name, age)</code></pre>
+                        <label class="output-toggle">
+                            <input type="checkbox" class="toggle-input">
+                            <span class="toggle-btn"></span>
+                            <pre class="output"><code>Harry Potter 12</code></pre>
+                        </label>
+                    </details>
+                    <details class="subtopic">
+                        <summary>Expressions and statements</summary>
+                        <p>
+                            An <strong>expression</strong> is something that has a value.<br>
+                            A <strong>statement</strong> is an instruction that does something.
+                        </p>
+                        <pre><code>
+5 + 3          # expression
+print(5 + 3)   # statement </code></pre>
+                        <label class="output-toggle">
+                            <input type="checkbox" class="toggle-input">
+                            <span class="toggle-btn"></span>
+                            <pre class="output"><code>8</code></pre>
+                        </label>
+                    </details>
+                    <details class="subtopic">
+                        <summary>Comments</summary>
+                        <p>Comments start with <code>#</code> and are ignored by Python. They are for humans.</p>
+                        <pre><code># This line explains what the next line does.
+print("This line will run")</code></pre>
+                        <label class="output-toggle">
+                            <input type="checkbox" class="toggle-input">
+                            <span class="toggle-btn"></span>
+                            <pre class="output"><code>This line will run</code></pre>
+                        </label>
+                    </details>
+
+                </div>
+            </details>
+            <details class="chapter">
+                <summary>Chapter 3: Functions</summary>
+                <div class="chapter-content">
+                    <details class="subtopic">
+                        <summary>Using built-in functions</summary>
+                        <p>Python comes with many built-in functions you can call directly.</p>
+                        <pre><code>
+print(len("hello"))   # length of the string
+print(type(3.14))     # type of the value</code></pre>
+                        <label class="output-toggle">
+                            <input type="checkbox" class="toggle-input">
+                            <span class="toggle-btn"></span>
+                            <pre class="output"><code>5
+&lt;class 'float'&gt;</code></pre>
+                        </label>
+                    </details>
+                    <details class="subtopic">
+                        <summary>Type conversion functions</summary>
+                        <p>Functions like <code>int()</code>, <code>float()</code>, and <code>str()</code> convert values between types.</p>
+                        <pre><code>
+numstr = "10"
+numint = int(numstr)
+print(numint + 5)</code></pre>
+                        <label class="output-toggle">
+                            <input type="checkbox" class="toggle-input">
+                            <span class="toggle-btn"></span>
+                            <pre class="output"><code>15</code></pre>
+                        </label>
+                    </details>
+                    <details class="subtopic">
+                        <summary>Defining your own function</summary>
+                        <p>You can create your own functions using <code>def</code>.</p>
+                        <pre><code>
+def greet():
+    print("Hello from a function!")
+    
+greet()</code></pre>
+                        <label class="output-toggle">
+                            <input type="checkbox" class="toggle-input">
+                            <span class="toggle-btn"></span>
+                            <pre class="output"><code>Hello from a function!</code></pre>
+                        </label>
+                    </details>
+
+                    <details class="subtopic">
+                        <summary>Parameters and return values</summary>
+                        <p>Functions can take inputs (parameters) and send back a result using <code>return</code>.</p>
+                        <pre><code>
+def add(a, b):
+    result = a + b
+    return result
+sum_value = add(3, 5)
+print(sum_value)</code></pre>
+                        <label class="output-toggle">
+                            <input type="checkbox" class="toggle-input">
+                            <span class="toggle-btn"></span>
+                            <pre class="output"><code>8</code></pre>
+                        </label>
+                    </details>
+                </div>
+            </details>
+            <details class="chapter">
+                <summary>Chapter 4: Conditionals &amp; Boolean Logic</summary>
+                <div class="chapter-content">
+                    <details class="subtopic">
+                        <summary>Boolean expressions</summary>
+                        <p>Boolean expressions evaluate to either <code>True</code> or <code>False</code>.</p>
+                        <pre><code>
+print(5 &gt; 3)
+print(10 == 2 * 5)
+print(7 &lt; 0)</code></pre>
+                        <label class="output-toggle">
+                            <input type="checkbox" class="toggle-input">
+                            <span class="toggle-btn"></span>
+                            <pre class="output"><code>
+True
+True
+False</code></pre>
+                        </label>
+                    </details>
+
+                    <details class="subtopic">
+                        <summary>if, elif, else</summary>
+                        <pre><code>
+marks = 82
+if marks &gt;= 90:
+    print("Grade A")
+elif marks &gt;= 75:
+    print("Grade B")
+else:
+    print("Grade C or below")</code></pre>
+                        <label class="output-toggle">
+                            <input type="checkbox" class="toggle-input">
+                            <span class="toggle-btn"></span>
+                            <pre class="output"><code>Grade B</code></pre>
+                        </label>
+                    </details>
+                    <details class="subtopic">
+                        <summary>Logical operators</summary>
+                        <p>Use <code>and</code>, <code>or</code>, and <code>not</code> to combine conditions.</p>
+                        <pre><code>
+age = 20
+hasid = True
+if age &gt;= 18 and hasid:
+    print("Allowed")
+else:
+    print("Not allowed")</code></pre>
+                        <label class="output-toggle">
+                            <input type="checkbox" class="toggle-input">
+                            <span class="toggle-btn"></span>
+                            <pre class="output"><code>Allowed</code></pre>
+                        </label>
+                    </details>
+                </div>
+            </details>
+            <details class="chapter">
+                <summary>Chapter 5: Loops (Iteration)</summary>
+                <div class="chapter-content">
+                    <details class="subtopic">
+                        <summary>while loop</summary>
+                        <p>A <code>while</code> loop repeats while the condition is <code>True</code>.</p>
+                        <pre><code>
+count = 1
+while count &lt;= 3:
+    print("Count is", count)
+    count = count + 1</code></pre>
+                        <label class="output-toggle">
+                            <input type="checkbox" class="toggle-input">
+                            <span class="toggle-btn"></span>
+                            <pre class="output"><code>
+Count is 1
+Count is 2
+Count is 3</code></pre>
+                        </label>
+                    </details>
+                    <details class="subtopic">
+                        <summary>for loop with range()</summary>
+                        <p>A <code>for</code> loop is useful when you know how many times to repeat something.</p>
+                        <pre><code>
+for i in range(1, 4):
+    print("i is", i)</code></pre>
+                        <label class="output-toggle">
+                            <input type="checkbox" class="toggle-input">
+                            <span class="toggle-btn"></span>
+                            <pre class="output"><code>
+i is 1
+i is 2
+i is 3</code></pre>
+                        </label>
+                    </details>
+
+                    <details class="subtopic">
+                        <summary>Breaking out of a loop</summary>
+                        <pre><code>
+while True:
+    answer = input("Type 'quit' to exit: ")
+    if answer == "quit":
+        print("Goodbye!")
+        break</code></pre>
+                        <label class="output-toggle">
+                            <input type="checkbox" class="toggle-input">
+                            <span class="toggle-btn"></span>
+                            <pre class="output"><code>
+Example interaction:
+Type 'quit' to exit: hello
+Type 'quit' to exit: quit
+Goodbye!</code></pre>
+                        </label>
+                    </details>
+
+                </div>
+            </details>
+            <details class="chapter">
+                <summary>Chapter 6: Strings</summary>
+                <div class="chapter-content">
+                    <details class="subtopic">
+                        <summary>String basics</summary>
+                        <p>Strings are sequences of characters inside quotes.</p>
+                        <pre><code>
+text = "Python"
+print(text)</code></pre>
+                        <label class="output-toggle">
+                            <input type="checkbox" class="toggle-input">
+                            <span class="toggle-btn"></span>
+                            <pre class="output"><code>Python</code></pre>
+                        </label>
+                    </details>
+                    <details class="subtopic">
+                        <summary>Indexing and slicing</summary>
+                        <p>You can access characters or parts (slices) of a string using indices.</p>
+                        <pre><code>
+word = "Python"
+print(word[0])     # first character
+print(word[1:4])   # slice from index 1 to 3</code></pre>
+                        <label class="output-toggle">
+                            <input type="checkbox" class="toggle-input">
+                            <span class="toggle-btn"></span>
+                            <pre class="output"><code>
+P
+yth</code></pre>
+                        </label>
+                    </details>
+                    <details class="subtopic">
+                        <summary>Looping through a string</summary>
+                        <pre><code>
+for char in "hi":
+    print(char)</code></pre>
+                        <label class="output-toggle">
+                            <input type="checkbox" class="toggle-input">
+                            <span class="toggle-btn"></span>
+                            <pre class="output"><code>
+h
+i</code></pre>
+                        </label>
+                    </details>
+                    <details class="subtopic">
+                        <summary>Common string methods</summary>
+                        <pre><code>
+name = "hermione granger"
+print(name.upper())
+print(name.capitalize())</code></pre>
+                        <label class="output-toggle">
+                            <input type="checkbox" class="toggle-input">
+                            <span class="toggle-btn"></span>
+                            <pre class="output"><code>
+HERMOINE GRANGER
+Hermione Granger</code></pre>
+                        </label>
+                    </details>
+
+                </div>
+            </details>
+            <details class="chapter">
+                <summary>Chapter 7: Lists &amp; Basic Data Structures</summary>
+                <div class="chapter-content">
+
+                    <details class="subtopic">
+                        <summary>Creating and accessing lists</summary>
+                        <p>A list is an ordered collection of values.</p>
+                        <pre><code>
+fruits = ["apple", "banana", "cherry"]
+print(fruits[0])
+print(fruits[2])</code></pre>
+                        <label class="output-toggle">
+                            <input type="checkbox" class="toggle-input">
+                            <span class="toggle-btn"></span>
+                            <pre class="output"><code>
+apple
+cherry</code></pre>
+                        </label>
+                    </details>
+                    <details class="subtopic">
+                        <summary>List methods</summary>
+                        <pre><code>
+numbers = [1, 2, 3]
+numbers.append(4)
+numbers.remove(2)
+print(numbers)</code></pre>
+                        <label class="output-toggle">
+                            <input type="checkbox" class="toggle-input">
+                            <span class="toggle-btn"></span>
+                            <pre class="output"><code>[1, 3, 4]</code></pre>
+                        </label>
+                    </details>
+                    <details class="subtopic">
+                        <summary>Looping over a list</summary>
+                        <pre><code>
+colors = ["red", "green", "blue"]
+for color in colors:
+    print(color)</code></pre>
+                        <label class="output-toggle">
+                            <input type="checkbox" class="toggle-input">
+                            <span class="toggle-btn"></span>
+                            <pre class="output"><code>
+red
+green
+blue</code></pre>
+                        </label>
+                    </details>
+                </div>
+            </details>
+        </section>
+    </main>
+</body>
+</html>
